@@ -44,7 +44,7 @@ async def check(browser, base, width):
     assert await page.locator('[data-journal-table] tbody tr').count() == 1
     assert '상대2' in await page.locator('[data-journal-table]').inner_text()
     await page.locator('[data-new-record]').click()
-    await page.locator('input[name="opponent"]').fill('새 기록')
+    await page.locator('#matchForm input[name="opponent"]').fill('새 기록')
     await page.locator('input[name="map"]').fill('투혼')
     await page.locator('select[name="result"]').select_option('W')
     await page.locator('textarea[name="memo"]').fill('새 피드백')
