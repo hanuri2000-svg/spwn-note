@@ -1,0 +1,18 @@
+/* Local journal dashboard; use each site's existing theme and controls. */
+.journal-statistics,.journal-stat-panel,.journal-statistics .metric{min-width:0}
+.journal-statistics .journal-heading{margin-top:0;flex-wrap:wrap}
+.journal-statistics .journal-heading h2{font-size:clamp(24px,3vw,34px)}
+.journal-source{margin:0 0 18px;line-height:1.8;overflow-wrap:anywhere}
+.journal-statistics .metric>strong{overflow-wrap:anywhere}
+.journal-statistics .metric>small{line-height:1.7;overflow-wrap:anywhere}
+.journal-week{margin:0 0 24px;font-size:14px}
+.journal-statistics .segmented{display:flex;flex-wrap:wrap;max-width:100%;gap:6px}
+.journal-statistics .segmented button{min-width:0;white-space:nowrap}
+.journal-stat-panel{margin-top:18px;overflow:hidden}
+.journal-statistics .table-wrap{max-width:100%;overflow:auto}
+.journal-statistics .bar-track{min-width:70px}
+.journal-rival-form{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.journal-rival-form label{flex:1 1 180px;min-width:0}
+.journal-rival-form input{width:100%;min-height:42px}
+.journal-rival-form button{min-height:42px;white-space:nowrap}
+@media(max-width:700px){.journal-statistics .segmented{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:5px}.journal-statistics .segmented button{padding:9px 5px}.journal-statistics .metric>strong{font-size:clamp(23px,6vw,34px)}.journal-statistics .metric>strong small{font-size:12px}.journal-rival-form label{flex-basis:100%}.journal-rival-form button{flex:1}.journal-statistics .bar-track{max-width:100px}}
